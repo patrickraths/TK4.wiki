@@ -24,7 +24,7 @@ To allow for persistent storage of data, the container exposes two volumes:
 | tk4_dasd | The DASD (Direct Access Storage Device) that are part of the TK4- default configuration
 | tk4_dasd.usr | User defined DASD
 
-The TK4- container is built on the basis of another container that provides the SDL-Hercules-390 runtime environment. For details regarding SDL-Hercules-390 refer to [this Github repository](https://github.com/patrickraths/SDL-Hercules-390). Details on how to build TK4- as a container using this repository can be found here.
+The TK4- container is built on the basis of another container that provides the SDL-Hercules-390 runtime environment. For details regarding SDL-Hercules-390 refer to [this Github repository](https://github.com/patrickraths/SDL-Hercules-390). Details on how to build TK4- as a container using this repository can be found [here](Creating the TK4- Docker image).
 
 ### Building the TK4- Container
 
