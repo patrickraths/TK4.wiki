@@ -1,4 +1,11 @@
-# TK4 Update 8 Wiki
+# TK4- (Update 8) running as Docker Container
+<img align="right" width="400" src="https://github.com/patrickraths/TK4/assets/43680256/eb6c3c1b-31d5-447f-8421-40d5abfc78a0">
+MVS (Multiple Virtual Storage) is the most commonly used Operating System on IBM Mainframe System and has since evolved into z/OS. Version 3.8j of MVS is the last version of MVS that can be run without infringing any license agreements on the [Hercules](https://en.wikipedia.org/wiki/Hercules_(emulator))
+
+
+https://wotho.ethz.ch/tk4-/
+
+
 ## Changes to TK4 Update 8
 The following changes were applied to the default TK4- Update 8 configuration as available on https://wotho.ethz.ch/tk4-/
 - Remove embedded Hercules
@@ -6,6 +13,8 @@ The following changes were applied to the default TK4- Update 8 configuration as
 - Remove support to run Hercules in unattended (daemon) mode
 - Modifed startup files
 - Added support for user defined DASD using docker volume
+
+## Create the TK4- Docker Image
 
 [[Create the TK4 Docker image]]
 
