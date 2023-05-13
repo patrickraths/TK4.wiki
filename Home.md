@@ -7,7 +7,8 @@ The following changes were applied to the default TK4- Update 8 configuration as
 - Modifed startup files
 - Added support for user defined DASD using docker volume
 
-[[Creating the Docker image]]
+
+
 
 ***
 
