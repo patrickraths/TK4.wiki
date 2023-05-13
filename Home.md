@@ -25,11 +25,12 @@ To allow for persistent storage of data, the container exposes two volumes:
 | tk4_dasd.usr | User defined DASD
 
 ### Building the TK4- Container
-The TK4- Container is built on the basis of another container that contains the runtime SDL-Hercules-390. Both containers are available for download on Docker Hub
+The TK4- Container is built on the basis of another container that contains the Hercules Hyperion runtime. Both containers are available for download on Docker Hub
 | Container | Link | Remarks |
 | :---  | :--- | :--- |
-| SDL-Hercules-390 | `docker pull praths/sdl-hercules-390:latest` | For details refer to the [Github repository](https://github.com/patrickraths/SDL-Hercules-390) 
-| TK4- | `docker pull praths/tk4:latest` | askdlfj
+| SDL-Hercules-390 | `docker pull praths/sdl-hercules-390:latest` | For details refer to the [SDL-Hercules-390 Github repository](https://github.com/patrickraths/SDL-Hercules-390) 
+| TK4- | `docker pull praths/tk4:latest` | 
+
 
 
 ### Running TK4 as container
