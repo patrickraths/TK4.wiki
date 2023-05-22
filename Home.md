@@ -31,3 +31,6 @@ The TK4- container is built on the basis of another container that provides the 
 
 
 ### Running TK4 as container
+jhkj [Hercules Console](Hercules Console) jnlkj
+
+[[Hercules Console|Hercules Console]]
